@@ -48,7 +48,7 @@ const endpoint =
 {
 	allowCORS: false, //default: false. Allow CORS for this endpoint
 
-	description: 'Some description goes here', //Description for the Docker
+	description: 'Some description goes here', //Description for the documentation engines
 	
 	disabled: {environment: 'dev'}, //Disable condition. See 2.5 Enable/disable conditions
 	
